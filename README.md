@@ -1,5 +1,8 @@
 # Working Capital Desk
 
+
+
+
 Free working-capital and 13-week cash-forecast desk for Indian MSMEs — built for the
 rank-1 deep problem: the working-capital trap (delayed customer payments, a long
 collection cycle and a wide formal-credit gap).
@@ -69,3 +72,32 @@ Typed server actions with a per-artifact SQLite database (Drizzle schema in
 6. Track inventory lock and blocked GST ITC. Download PDF/CSV report.
 Example: cash Rs1,00,000 + receivable Rs2,00,000 - payable Rs1,50,000. If the customer delays 30 days, lowest closing can drop to -Rs50,000, highlighted before salary day.
 Free, starts empty, private data, no bank login, no auto-send. Deterministic math, assumptions labelled, not financial advice.
+
+
+## Features — working capital management India
+
+Free working capital management for India: a cash flow forecast for MSME owners, a receivables tracker, payables tracker, inventory lock tracker and GST ITC tracker in one desk. No signup, starts empty, private data, no bank login and no auto-send.
+
+- 13-week cash flow forecast MSME planning with weekly opening/closing balances and danger-week alerts
+- Receivables tracker with due/promise dates, days late and copy-ready chase drafts
+- Payables tracker with MSME 45-day check flags
+- Inventory lock and slow/dead stock flags
+- GST ITC tracker for blocked input tax credit and GSTR-2B follow-up
+- What-if delay slider, action list ranked by cash impact, PDF/CSV reports
+
+## FAQ
+
+### What is working capital management for an MSME in India?
+It is tracking cash today against money owed by customers (receivables), money owed to suppliers (payables), stock locked in inventory and GST ITC blocked, so short-term cash gaps are visible before they happen.
+
+### How does the 13-week cash flow forecast work?
+Enter cash today, add receivables and payables with due dates, and the desk builds weekly cash in, cash out and closing balance for 13 weeks. Example: cash Rs1,00,000 + receivable Rs2,00,000 - payable Rs1,50,000; if the customer delays 30 days, the lowest closing balance can fall to -Rs50,000.
+
+### Is it free and private?
+Yes. It is free, starts empty, needs no signup, has no bank login and never auto-sends messages. Your data stays private.
+
+### Is this financial advice?
+No. It is deterministic planning math with labelled assumptions, not financial, tax or legal advice. Check MSME 45-day and GST ITC flags with your CA.
+
+
+
