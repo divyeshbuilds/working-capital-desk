@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-cvm/
+.space-build/
+audits/
+*.db
+*.db-wal
+*.db-shm
+.tsbuildinfo*
+.env
+.env.*
+!.env.example
